@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 v4
 
 Performance fixes Group Org
@@ -5,3 +6,14 @@ Performance fixes Group Org
 v3.10.6
 
 Lockouts saved
+=======
+- SearchPanel
+    - Progress filter by difficulty, currently only by number ApplicationViewer (HIGH)
+    - Invitation button, maybe (LOW)
+
+- EntryCreation
+    - Minimal work done for no errors only (HIGH-ISH)
+
+- ApplicationViewer
+    - General work done, tons of testing to do for secret shit (MEDIUM)
+>>>>>>> 2f6d2df (Init for v4)

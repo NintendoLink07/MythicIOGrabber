@@ -1,0 +1,323 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_MainFrame" inherits="BackdropTemplate" movable="true" registerForDrag="LeftButton" mixin="MIOG_MainFrameMixin" hidden="true" toplevel="true" virtual="true">
+        <Frames>
+            <Frame parentKey="TitleBar" inherits="BackdropTemplate" mixin="MIOG_MainFrameTitleBarMixin">
+                <Size y="22" />
+                <Anchors>
+                    <Anchor point="TOPLEFT" x="1" y="-1"/>
+                    <Anchor point="TOPRIGHT" x="-1" y="-1"/>
+                </Anchors>
+
+                <Layers>
+                    <Layer level="BACKGROUND">
+                        <Texture parentKey="Background" setAllPoints="true" />
+                    </Layer>         
+                    
+                    <Layer level="OVERLAY">
+                        <FontString parentKey="InvisibleText" font="GameFontHighlight" wordwrap="false" nonspacewrap="false" hidden="true">
+                            <Size x="256" y="16" />
+                        </FontString>
+                    </Layer>
+                </Layers>
+
+                <Frames>
+                    <Button parentKey="CloseButton" inherits="UIPanelCloseButton">
+                        <Size x="17" y="17" />
+                        <Anchors>
+                            <Anchor point="RIGHT" x="-2" />
+                        </Anchors>
+					</Button>
+
+                    <Button parentKey="SettingsButton" inherits="UIPanelIconDropdownButtonTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" x="-2" relativeKey="$parent.CloseButton" relativePoint="LEFT"/>
+                        </Anchors>
+                    </Button>
+
+                    <Frame parentKey="ScrollBox" inherits="WowScrollBoxList">
+                        <Anchors>
+                            <Anchor point="TOPLEFT" x="1"/>
+                            <Anchor point="BOTTOMLEFT" x="1" y="2"/>
+                            <Anchor point="RIGHT" x="-2" relativeKey="$parent.SettingsButton" relativePoint="LEFT"/>
+                        </Anchors>
+                    </Frame>
+                </Frames>
+                        
+                <Scripts>
+                    <OnLoad method="OnLoad" />
+                </Scripts>
+            </Frame>
+
+            <Frame parentKey="Settings" inherits="MIOG_SettingsPanel" toplevel="true" hidden="true">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.TitleBar" relativePoint="BOTTOMLEFT"/>
+                    <Anchor point="BOTTOMRIGHT"/>
+                </Anchors>
+            </Frame>    
+            
+            <Frame parentKey="ScrollBarArea" inherits="BackdropTemplate">
+                <Size x="18" />
+
+                <Anchors>
+                    <Anchor point="TOPRIGHT" relativeKey="$parent.TitleBar" relativePoint="BOTTOMRIGHT" y="-1"/>
+                    <Anchor point="BOTTOMRIGHT" x="-1" y="1"/>
+                </Anchors>
+
+                <Frames>
+                    <EventFrame parentKey="ScrollBar" inherits="MinimalScrollBar" scale="0.8">
+                        <Size x="16" />
+                        <Anchors>
+                            <Anchor point="TOP" y="-4"/>
+                            <Anchor point="BOTTOM" y="4"/>
+                        </Anchors>
+                    </EventFrame>
+                </Frames>
+            </Frame>
+            
+            <Frame parentKey="CurrencyBar" inherits="MIOG_MainFrameCurrencyBar">
+                <Size y="18" />
+
+                <Anchors>
+                    <Anchor point="BOTTOMLEFT" x="1" y="1"/>
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ScrollBarArea" relativePoint="BOTTOMLEFT" x="-1" y="1"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Center" inherits="BackdropTemplate">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.TitleBar" relativePoint="BOTTOMLEFT" y="-1" />
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.CurrencyBar" relativePoint="TOPRIGHT" y="1" />
+                </Anchors>
+
+                <Frames>
+                    <Button parentKey="RequeueButton" inherits="BigRedRefreshButtonTemplate">
+                        <Size x="24" y="24" />
+                        <Anchors>
+                            <Anchor point="TOPRIGHT" relativePoint="TOP" x="-2" y="-2"/>
+                        </Anchors>
+                        <Scripts>
+                            <OnLeave function="GameTooltip_Hide" />
+                        </Scripts>
+                    </Button>
+
+                    <DropdownButton parentKey="Dropdown" inherits="WowStyle1DropdownTemplate" mixin="MIOG_MainFrameDropdownMixin">
+                        <Anchors>
+                            <Anchor point="TOPLEFT" x="2" y="-2"/>
+                            <Anchor point="TOPRIGHT" relativeKey="$parent.RequeueButton" relativePoint="TOPLEFT" x="-4" y="-3"/>
+                        </Anchors>
+
+                        <Scripts>
+                            <OnEvent method="OnEvent" />
+                        </Scripts>
+                    </DropdownButton>
+
+                    <Frame parentKey="BottomRightPanel" inherits="BackdropTemplate">
+                        <Size y="24" />
+
+                        <Anchors>
+                            <Anchor point="BOTTOMLEFT" relativePoint="BOTTOM" x="1" y="2"/>
+                            <Anchor point="BOTTOMRIGHT" x="-2" y="2"/>
+                        </Anchors>
+
+                        <Layers>
+                            <Layer level="BACKGROUND"> 
+                                <Texture parentKey="BackgroundBorder" setAllPoints="true" atlas="ClickCastList-ButtonBackground" />
+                            </Layer>
+                        </Layers>
+
+                        <Frames>
+                             <Button parentKey="OmniumFolioButton">
+                                <Size x="20" y="20" />
+
+                                <NormalTexture atlas="midnight-landingbutton-up" />
+                                <PushedTexture atlas="midnight-landingbutton-down" />
+                                <HighlightTexture file="Interface\Buttons\UI-Common-MouseHilight" alphaMode="ADD"/>
+
+                                <Anchors>
+                                    <Anchor point="RIGHT" x="-2"/>
+                                </Anchors>
+                                
+                                <Scripts>
+                                    <OnClick>
+                                        ToggleExpansionLandingPage()
+                                    </OnClick>
+
+                                    <OnEnter>
+                                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                                        GameTooltip:SetText(RUNES_OF_POWER)
+                                        GameTooltip:AddLine(MIDNIGHT_LANDING_PAGE_TOOLTIP)
+                                        GameTooltip:Show()
+                                    </OnEnter>
+                                    <OnLeave function="GameTooltip_Hide" />
+                                </Scripts>
+                            </Button>
+
+                            <Frame parentKey="Keystone" mixin="MIOG_MainFrameKeystoneMixin">
+                                <Size y="20" />
+                                <Anchors>
+                                    <Anchor point="LEFT"/>
+                                    <Anchor point="RIGHT" relativeKey="$parent.OmniumFolioButton" relativePoint="LEFT" x="-4"/>
+                                </Anchors>
+
+                                <Frames>
+                                    <Button parentKey="Button">
+                                        <Size x="18" y="18" />
+
+                                        <Anchors>
+                                            <Anchor point="LEFT" relativeKey="$parent" x="2" />
+                                        </Anchors>
+
+                                        <HighlightTexture file="Interface\Buttons\UI-Common-MouseHilight" setAllPoints="true" alphaMode="ADD"/>
+
+                                        <Scripts>
+                                            <OnLeave function="GameTooltip_Hide" />
+                                        </Scripts>
+                                    </Button>
+                                </Frames>
+                                
+                                <Layers>
+                                    <Layer level="BORDER">
+                                        <Texture parentKey="Border" file="Interface\Buttons\UI-Quickslot-Depress">
+                                            <Anchors>
+                                                <Anchor point="TOPLEFT" relativeKey="$parent.Button" x="1" y="-1"/>
+                                                <Anchor point="BOTTOMRIGHT" relativeKey="$parent.Button" x="-1" y="1"/>
+                                            </Anchors>
+                                        </Texture>
+                                    </Layer>
+
+                                    <Layer level="OVERLAY">
+                                        <FontString parentKey="Name" font="GameFontHighlight" justifyH="LEFT" wordwrap="false" nonspacewrap="false">
+                                            <Anchors>
+                                                <Anchor point="LEFT" relativeKey="$parent.Button" relativePoint="RIGHT" x="2"/>
+                                            </Anchors>
+                                        </FontString>
+                                    </Layer>
+                                </Layers>
+
+                                <Scripts>
+                                    <OnEvent method="OnEvent" />
+                                    <OnLoad method="OnLoad" />
+                                </Scripts>
+                            </Frame>
+                        </Frames>
+                    </Frame>
+
+                    <Frame parentKey="LastGroupPanel" inherits="MIOG_MainFrameLastGroupPanel">
+                        <Size y="48" />
+                        <Anchors>
+                            <Anchor point="BOTTOMLEFT" x="2" y="2"/>
+                            <Anchor point="BOTTOMRIGHT" relativeKey="$parent" relativePoint="BOTTOM" x="-1" y="2"/>
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="BarList" mixin="MIOG_MainFrameBarListMixin">
+                        <Anchors>
+                            <Anchor point="TOPLEFT" relativePoint="TOP" x="2" y="-2"/>
+                            <Anchor point="BOTTOMRIGHT" relativeKey="$parent.BottomRightPanel" relativePoint="TOPRIGHT" y="2"/>
+                        </Anchors>
+
+                        <Frames>
+                            <Frame parentKey="ScrollBox" inherits="WowScrollBoxList" setAllPoints="true" />
+                        </Frames>
+
+                        <Scripts>
+                            <OnLoad method="OnLoad" />
+                        </Scripts>
+                    </Frame>
+                </Frames>
+            </Frame>
+
+            <Frame parentKey="QueuePanel" inherits="BackdropTemplate" mixin="MIOG_MainFrameQueuePanelMixin">
+                <Size x="256" />
+                <Anchors>
+                    <Anchor point="TOPRIGHT" relativePoint="TOPLEFT" y="-1"/>
+                    <Anchor point="BOTTOMRIGHT" relativePoint="BOTTOMLEFT" y="1"/>
+                </Anchors>
+
+                <Layers>
+                    <Layer level="BACKGROUND">
+                        <Texture parentKey="BackgroundBorder" setAllPoints="true" atlas="ClickCastList-ButtonBackground">
+                            <Anchors>
+                                <Anchor point="TOPLEFT" x="1" y="-1"/>
+                                <Anchor point="BOTTOMRIGHT" x="-1" y="1"/>
+                            </Anchors>
+                        </Texture>
+                    </Layer>
+
+                    <Layer level="BORDER"> 
+                        <Texture parentKey="TransparentDark">
+                            <Color r="0.1" g="0.1" b="0.1" a="0.45" />
+                            <Anchors>
+                                <Anchor point="TOPLEFT" x="1" y="-1"/>
+                                <Anchor point="BOTTOMRIGHT" x="-1" y="1"/>
+                            </Anchors>
+                        </Texture>
+                    </Layer>
+
+                    <Layer level="OVERLAY"> 
+                        <FontString parentKey="Title" font="GameFontHighlight" text="Your active queues will be displayed here">
+                            <Anchors>
+                                <Anchor point="LEFT" x="4"/>
+                                <Anchor point="RIGHT" x="-4" />
+                            </Anchors>
+                        </FontString>
+                    </Layer>
+                </Layers>
+
+                <Frames>
+                    <Frame parentKey="ScrollBox" inherits="WowScrollBoxList" setAllPoints="true" />
+                </Frames>
+
+                <Scripts>
+                    <OnLoad method="OnLoad" />
+                    <OnShow method="OnShow" />
+                    <OnEvent method="OnEvent" />
+                </Scripts>
+            </Frame>
+
+            <Frame parentKey="FilterPanel" inherits="MIOG_FilterPanel">
+                <Size x="256" />
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativePoint="TOPRIGHT"  y="-1"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="SearchPanel" inherits="MIOG_SearchPanel" hidden="true">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.TitleBar" relativePoint="BOTTOMLEFT" y="-1" />
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.CurrencyBar" relativePoint="TOPRIGHT" y="1" />
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="EntryCreation" inherits="MIOG_EntryCreation" hidden="true">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.TitleBar" relativePoint="BOTTOMLEFT" y="-1" />
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.CurrencyBar" relativePoint="TOPRIGHT" y="1" />
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="ApplicationViewer" inherits="MIOG_ApplicationViewer" hidden="true">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.TitleBar" relativePoint="BOTTOMLEFT" y="-1" />
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.CurrencyBar" relativePoint="TOPRIGHT" y="1" />
+                </Anchors>
+            </Frame>
+        </Frames>
+
+        <Layers>
+            <Layer level="BACKGROUND">
+                <Texture parentKey="Background" setAllPoints="true" />
+            </Layer>
+        </Layers>
+        
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnEvent method="OnEvent" />
+            <OnMouseDown method="OnMouseDown" />
+            <OnMouseUp method="OnMouseUp" />
+            <OnShow method="OnShow" />
+            <OnHide method="OnHide" />
+        </Scripts>
+    </Frame>
+</Ui>

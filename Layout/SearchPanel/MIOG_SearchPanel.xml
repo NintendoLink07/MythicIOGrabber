@@ -1,0 +1,95 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_SearchPanel" inherits="BackdropTemplate" mixin="MIOG_SearchPanelMixin" virtual="true">
+        <Frames>
+            <Button parentKey="RefreshButton">
+                <Size x="32" y="32"/>
+                <Anchors>
+                    <Anchor point="RIGHT" x="-2"/>
+                </Anchors>
+                <Layers>
+                    <Layer level="ARTWORK" textureSubLevel="5">
+                        <Texture parentKey="Icon" file="Interface\Buttons\UI-RefreshButton">
+                            <Size x="16" y="16"/>
+                            <Anchors>
+                                <Anchor point="CENTER"/>
+                            </Anchors>
+                        </Texture>
+                    </Layer>
+                </Layers>
+                <NormalTexture file="Interface\Buttons\UI-SquareButton-Up"/>
+                <PushedTexture file="Interface\Buttons\UI-SquareButton-Down"/>
+                <DisabledTexture file="Interface\Buttons\UI-SquareButton-Disabled"/>
+                <HighlightTexture file="Interface\Buttons\UI-Common-MouseHilight" alphaMode="ADD"/>
+                <Scripts>
+                    <OnClick>
+                        self:GetParent():Refresh()
+                    </OnClick>
+                    <OnEnter>
+                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+                        GameTooltip:SetText(BAG_FILTER_TITLE_SORTING)
+                        GameTooltip:Show()
+                    </OnEnter>
+                </Scripts>
+            </Button>
+
+            <Frame parentKey="SortBar" inherits="MIOG_SortBarTemplate">
+                <Size y="32" />
+                <Anchors>
+                    <Anchor point="TOPLEFT" x="2" y="-2" />
+                    <Anchor point="TOPRIGHT" relativeKey="$parent.RefreshButton" relativePoint="TOPLEFT" x="-2" y="-2"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="ScrollBox" inherits="WowScrollBoxList">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.SortBar" relativePoint="BOTTOMLEFT" y="-2" />
+                    <Anchor point="BOTTOMRIGHT" x="-2" y="3" />
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="BorderFrame" inherits="BackdropTemplate" frameStrata="MEDIUM">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.ScrollBox" />
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ScrollBox"/>
+                </Anchors>
+            </Frame>
+        </Frames>
+
+        <Layers>
+            <Layer level="BACKGROUND">
+                <Texture parentKey="TransparentDark">
+                    <Color r="0.05" g="0.05" b="0.05" a="0.9" />
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.ScrollBox" />
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ScrollBox"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+
+            <Layer level="BORDER">
+                <Texture parentKey="RefreshButtonGlow" atlas="AlliedRace-UnlockingFrame-BottomButtonsSelectionGlow" hidden="true">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.RefreshButton" x="-2" y="3" />
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.RefreshButton" x="1" y="-3" />
+                    </Anchors>
+                </Texture>
+            </Layer>
+
+            <Layer level="OVERLAY">
+                <FontString parentKey="NoGroupsFound" font="GameFontHighlight" hidden="true" justifyH="CENTER" wordwrap="true" nonspacewrap="true" text="">
+                    <Anchors>
+                        <Anchor point="LEFT" x="32" />
+                        <Anchor point="RIGHT" x="-32" />
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnShow method="OnShow" />
+            <OnEvent method="OnEvent" />
+        </Scripts>
+    </Frame>
+</Ui>

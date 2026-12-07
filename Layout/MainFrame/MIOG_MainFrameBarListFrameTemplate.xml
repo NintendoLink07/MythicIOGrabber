@@ -1,0 +1,63 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_MainFrameBarListFrameTemplate" mixin="MIOG_CustomEditModeMixin, MIOG_MainFrameBarMixin" virtual="true">
+        <Size y="24" />
+
+        <Frames>
+            <CheckButton parentKey="Pin" inherits="UICheckButtonTemplate" hidden="true">
+                <NormalTexture file="Interface\Addons\MythicIOGrabber\Resources\pin-outline@32.tga" />
+                <PushedTexture file="Interface\Addons\MythicIOGrabber\Resources\pin-pushed@32.tga" />
+                <CheckedTexture file="Interface\Addons\MythicIOGrabber\Resources\pin-filled@32.tga" />
+                <HighlightTexture file="Interface\Addons\MythicIOGrabber\Resources\pin-highlight@32.tga" alphaMode="ADD" />
+
+                <Size x="16" y="16" />
+                <Anchors>
+                    <Anchor point="RIGHT" x="-4" y="1"/>
+                </Anchors>
+
+                <Scripts>
+                    <PostClick>
+                        if(self:GetChecked()) then
+		                    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+
+                        else
+		                    PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_OFF)
+
+                        end
+                    </PostClick>
+
+                    <OnEnter>
+                        GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+
+                        if(self:GetChecked()) then
+                            GameTooltip:SetText("Unpin this bar")
+                            GameTooltip:AddLine("To repin this bar later: unlock via right clicking any bar or via the settings")
+
+                        else
+                            GameTooltip:SetText("Pin this bar")
+
+                        end
+
+                        GameTooltip:Show()
+                    </OnEnter>
+                    <OnLeave function="GameTooltip_Hide" />
+                </Scripts>
+            </CheckButton>
+        </Frames>
+
+        <Layers>
+            <Layer level="OVERLAY">
+                <FontString parentKey="Name" font="GameFontHighlight">
+                    <Anchors>
+                        <Anchor point="LEFT" x="8" y="1"/>
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnLeave function="GameTooltip_Hide" />
+        </Scripts>
+    </Frame>
+</Ui>

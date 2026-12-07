@@ -1,4 +1,5 @@
 local addonName, miog = ...
+<<<<<<< HEAD
 _G.MythicIOGrabber = miog
 
 --miog.openRaidLib = LibStub:GetLibrary("LibOpenRaid-1.0")
@@ -176,6 +177,12 @@ end
 
 
 SLASH_MIOG1 = '/miog'
+=======
+
+miog.MainFrame = CreateFrame("Frame", addonName .. "_MainFrame", UIParent, "MIOG_MainFrame")
+
+SLASH_MIOG21 = '/miog'
+>>>>>>> 2f6d2df (Init for v4)
 
 local function handler(msg, editBox)
 	local command, rest = msg:match("^(%S*)%s*(.-)$")
@@ -183,6 +190,7 @@ local function handler(msg, editBox)
 	if(command == "") then
 
 	elseif(command == "options") then
+<<<<<<< HEAD
 		MIOG_OpenInterfaceOptions()
 
 	elseif(command == "debugon_av") then
@@ -334,10 +342,13 @@ local function handler(msg, editBox)
 
 		print("Debug mode off - Normal search result mode")
 		miog.F.IS_IN_DEBUG_MODE = false
+=======
+>>>>>>> 2f6d2df (Init for v4)
 
 	end
 end
 
+<<<<<<< HEAD
 SlashCmdList["MIOG"] = handler
 
 local eventReceiver = CreateFrame("Frame", "MythicIOGrabber_EventReceiver")
@@ -379,3 +390,6 @@ function miog:GetImageForMapID(mapID)
 
 	end
 end
+=======
+SlashCmdList["MIOG"] = handler
+>>>>>>> 2f6d2df (Init for v4)

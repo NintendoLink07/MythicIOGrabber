@@ -1,0 +1,28 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_EntryCreation" inherits="BackdropTemplate" mixin="MIOG_EntryCreationMixin" virtual="true">
+        <Frames>
+            <DropdownButton parentKey="GroupsDropdown" inherits="WowStyle1DropdownTemplate">
+                <Size y="26" />
+
+                <Anchors>
+                    <Anchor point="TOPLEFT" x="2" y="-2"/>
+                    <Anchor point="TOPRIGHT" x="-2" y="-2"/>
+                </Anchors>
+            </DropdownButton>
+
+            <Frame parentKey="BorderFrame" inherits="BackdropTemplate" frameStrata="MEDIUM">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.ScrollBox" />
+                    <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ScrollBox" y="-1"/>
+                </Anchors>
+            </Frame>
+        </Frames>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnShow method="OnShow" />
+            <OnEvent method="OnEvent" />
+        </Scripts>
+    </Frame>
+</Ui>

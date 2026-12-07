@@ -1,0 +1,230 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_FilterPanel" inherits="BackdropTemplate, VerticalLayoutFrame" mixin="MIOG_TabulatorParentMixin, MIOG_FilterPanelMixin" virtual="true">
+        <KeyValues>
+            <KeyValue key="topPadding" value="2" type="number" />
+            <KeyValue key="bottomPadding" value="16" type="number" />
+            <KeyValue key="leftPadding" value="3" type="number" />
+            <KeyValue key="rightPadding" value="2" type="number" />
+            <KeyValue key="spacing" value="2" type="number" />
+        </KeyValues>
+
+        <Frames>
+            <Frame parentKey="Class1" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="1" type="number" />
+                </KeyValues>
+            </Frame>
+
+            <Frame parentKey="Class2" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="2" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class3" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="3" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class4" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="4" type="number" />
+                </KeyValues>
+            </Frame>
+
+            <Frame parentKey="Class5" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="5" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class6" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="6" type="number" />
+                </KeyValues>
+            </Frame>
+            <Frame parentKey="Class7" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="7" type="number" />
+                </KeyValues>
+            </Frame>
+
+            <Frame parentKey="Class8" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="8" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class9" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="9" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class10" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="10" type="number" />
+                </KeyValues>
+            </Frame>
+
+            <Frame parentKey="Class11" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="11" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class12" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="12" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Class13" inherits="MIOG_FilterPanelClassFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="13" type="number" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="GroupFit" inherits="MIOG_FilterPanelCheckboxFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="14" type="number" />
+                    <KeyValue key="textValue" value="Group fit" type="string" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="RessFit" inherits="MIOG_FilterPanelCheckboxFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="15" type="number" />
+                    <KeyValue key="textValue" value="Resurrection fit" type="string" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="LustFit" inherits="MIOG_FilterPanelCheckboxFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="16" type="number" />
+                    <KeyValue key="textValue" value="Bloodlust fit" type="string" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="HideHardDeclines" inherits="MIOG_FilterPanelCheckboxFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="17" type="number" />
+                    <KeyValue key="textValue" value="Hide hard declines" type="string" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Tank" inherits="MIOG_FilterPanelRoleFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="20" type="number" />
+                    <KeyValue key="textValue" value="TANK" type="global" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Healer" inherits="MIOG_FilterPanelRoleFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="21" type="number" />
+                    <KeyValue key="textValue" value="HEALER" type="global" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Damager" inherits="MIOG_FilterPanelRoleFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="22" type="number" />
+                    <KeyValue key="textValue" value="DAMAGER" type="global" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Rating" inherits="MIOG_FilterPanelSpinnerFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="23" type="number" />
+                    <KeyValue key="textValue" value="RATING" type="global" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="Progress" inherits="MIOG_FilterPanelSpinnerFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="24" type="number" />
+                    <KeyValue key="textValue" value="PVP_RANK_LEADER" type="global" />
+                    <KeyValue key="textValue2" value="PVP_PROGRESS_REWARDS_HEADER" type="global" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="GroupsCheck" inherits="MIOG_FilterPanelCheckboxFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="30" type="number" />
+                    <KeyValue key="textValue" value="Activities" type="string" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="GroupsGrid" inherits="MIOG_FilterPanelGroupsGridTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="31" type="number" />
+                    <KeyValue key="leftPadding" value="22" type="number" />
+                    <KeyValue key="textValue" value="ACTIVITIES" type="global" />
+                </KeyValues>
+            </Frame>
+            
+            <Frame parentKey="BossGrid" inherits="MIOG_FilterPanelBossGridTemplate">
+                <KeyValues>
+                    <KeyValue key="expand" value="true" type="boolean" />
+                    <KeyValue key="layoutIndex" value="32" type="number" />
+                    <KeyValue key="leftPadding" value="22" type="number" />
+                    <KeyValue key="textValue" value="ACTIVITIES" type="global" />
+                </KeyValues>
+            </Frame>
+        </Frames>
+            
+        <Layers>
+            <Layer level="BACKGROUND">
+                <Texture parentKey="BackgroundBorder" setAllPoints="true" atlas="ClickCastList-ButtonBackground">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" x="1" y="-1"/>
+                        <Anchor point="BOTTOMRIGHT" x="-1" y="1"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+
+            <Layer level="BORDER"> 
+                <Texture parentKey="TransparentDark">
+                    <Color r="0.1" g="0.1" b="0.1" a="0.45" />
+                    <Anchors>
+                        <Anchor point="TOPLEFT" x="1" y="-1"/>
+                        <Anchor point="BOTTOMRIGHT" x="-1" y="1"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnShow method="OnShow" />
+            <OnEvent method="OnEvent" />
+        </Scripts>
+    </Frame>
+</Ui>

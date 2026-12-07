@@ -1,0 +1,114 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Button name="MIOG_SearchPanelSearchResultFrameTemplate" inherits="BackdropTemplate" registerForClicks="LeftButtonUp, RightButtonUp" mixin="MIOG_SearchPanelSearchResultFrameMixin" virtual="true">
+        <Size y="48" />
+
+        <HighlightTexture atlas="search-highlight" alphaMode="ADD" />
+
+        <Frames>
+            <CheckButton parentKey="ExpandButton" inherits="MIOG_ExpandButtonTemplate">
+                <Size x="20" y="20"/>
+                <Anchors>
+                    <Anchor point="LEFT" x="2"/>
+                </Anchors>
+            </CheckButton>
+        </Frames>
+
+        <Layers>
+            <Layer level="BACKGROUND" textureSubLevel="-1"> 
+                <Texture parentKey="Background" setAllPoints="true" vertTile="true" horizTile="true"/>
+            </Layer>
+
+            <Layer level="BACKGROUND"> 
+                <Texture parentKey="TransparentDark" setAllPoints="true">
+                    <Color r="0.05" g="0.05" b="0.05" a="0.9" />
+                </Texture>
+            </Layer>
+
+             <Layer level="ARTWORK">
+                <Texture parentKey="Divider" atlas="UI-LFG-DividerLine">
+                    <Size y="2" />
+                    <Anchors>
+                        <Anchor point="LEFT" x="20" y="-2"/>
+                        <Anchor point="RIGHT" x="-20" y="-2"/>
+                    </Anchors>
+                </Texture>
+
+                <Texture parentKey="Attention" atlas="BattleBar-SwapPetFrame-Highlight" hidden="true">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" x="-1" y="1"/>
+                        <Anchor point="BOTTOMRIGHT" x="1" y="-1"/>
+                    </Anchors>
+                </Texture>
+
+                <Texture parentKey="Highlight" atlas="search-highlight" setAllPoints="true" hidden="true" />
+            </Layer>
+
+            <Layer level="OVERLAY">
+                <FontString parentKey="Title" font="GameFontHighlightMedium" justifyH="LEFT" justifyV="MIDDLE" outline="NORMAL" wordwrap="false" nonspacewrap="false">
+                    <Anchors>
+                        <Anchor point="BOTTOMLEFT" relativeKey="$parent.Divider" relativePoint="TOPLEFT" x="6" y="4"/>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.Divider" relativePoint="TOP" x="36" y="4"/>
+                    </Anchors>
+                </FontString>
+
+                <FontString parentKey="Activity" font="GameFontHighlight" justifyH="LEFT" justifyV="MIDDLE" outline="NORMAL" wordwrap="false" nonspacewrap="false">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.Divider" relativePoint="BOTTOMLEFT" x="6" y="-3"/>
+                    </Anchors>
+                </FontString>
+
+                <FontString parentKey="Composition" font="GameFontHighlightMedium" justifyH="LEFT" justifyV="MIDDLE" outline="NORMAL" text="Test1">
+                    <Size x="80" />
+                    <Anchors>
+                        <Anchor point="BOTTOMLEFT" relativeKey="$parent.Title" relativePoint="BOTTOMRIGHT" x="6"/>
+                    </Anchors>
+                </FontString>
+
+                <Texture parentKey="LeaderCrown" atlas="plunderstorm-glues-icon-leader" hidden="true">
+                    <Size x="16" y="16" />
+                </Texture>
+            </Layer>
+        </Layers>
+        
+        <Frames>
+            <Button parentKey="Cancel" inherits="UIPanelCloseButton" hidden="true">
+                <Size x="20" y="20" />
+                <Anchors>
+                    <Anchor point="RIGHT" x="-2"/>
+                </Anchors>
+                <Scripts>
+                    <OnClick>
+                        C_LFGList.CancelApplication(self:GetParent():GetData().resultID)
+
+                    </OnClick>
+                </Scripts>
+            </Button>
+
+            <Frame parentKey="StatusFrame" hidden="true" framestrata="DIALOG">
+                <Anchors>
+                    <Anchor point="TOPLEFT" x="1" y="-1"/>
+                    <Anchor point="BOTTOMRIGHT" x="-1" y="1"/>
+                </Anchors>
+
+                <Layers>
+                    <Layer level="BACKGROUND">
+                        <Texture setAllPoints="true">
+                            <Color r="0.1" g="0.1" b="0.1" a="0.9" />
+                        </Texture>
+                    </Layer>
+                    <Layer level="OVERLAY">
+                        <FontString parentKey="Text" font="SystemFont_Shadow_Large" justifyH="CENTER" justifyV="MIDDLE" outline="NORMAL" setAllPoints="true" />
+                    </Layer>
+                </Layers>
+            </Frame>
+        </Frames>
+            
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnEnter method="OnEnter" />
+            <OnClick method="OnClick" />
+            <OnLeave function="LFGListSearchEntry_OnLeave" />
+        </Scripts>
+    </Button>
+</Ui>

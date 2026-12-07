@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog],
 and this project adheres to [Semantic Versioning].
 
 
+<<<<<<< HEAD
 
 ## [3.10.6] - 2026-08-26
 
@@ -27,6 +28,8 @@ Starting October version 4.0 will be released, fully secret value secure and wit
 
 
 
+=======
+>>>>>>> 2f6d2df (Init for v4)
 ## [3.10.5] - 2026-08-19
 
 ### Fixed
@@ -5169,9 +5172,13 @@ Basically just the rating for the bracket and the tier they're currently in
 [semantic versioning]: https://semver.org/spec/v2.0.0.html
 
 <!-- Versions -->
+<<<<<<< HEAD
 [unreleased]: https://github.com/NintendoLink07/MythicIOGrabber/compare/3.10.6..HEAD
 [3.10.6]: https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/3.10.6
 [3.10.5]: https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/3.10.5
+=======
+[unreleased]: https://github.com/NintendoLink07/MythicIOGrabber/compare/3.10.4b..HEAD
+>>>>>>> 2f6d2df (Init for v4)
 [3.10.4b]: https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/3.10.4b
 [3.10.4a]: https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/3.10.4a
 [3.10.4]: https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/3.10.4

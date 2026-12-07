@@ -1,0 +1,26 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_MainFrameCurrencyBar" inherits="BackdropTemplate" mixin="MIOG_MainFrameCurrencyBarMixin" virtual="true">
+        <Layers>
+            <Layer level="BACKGROUND">
+                <Texture parentKey="BackgroundBorder" setAllPoints="true" atlas="ClickCastList-ButtonBackground" />
+            </Layer>
+
+            <Layer level="OVERLAY">
+                <FontString parentKey="InvisibleText" font="GameFontHighlight" wordwrap="false" nonspacewrap="false" hidden="true">
+                    <Size x="256" y="16" />
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Frames>
+            <Frame parentKey="ScrollBox" inherits="WowScrollBoxList" setAllPoints="true" />
+        </Frames>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnShow method="OnShow" />
+            <OnEvent method="OnEvent" />
+        </Scripts>
+    </Frame>
+</Ui>

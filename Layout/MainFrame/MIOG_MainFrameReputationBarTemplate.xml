@@ -1,0 +1,45 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_MainFrameReputationBarTemplate" inherits="MIOG_MainFrameBarListFrameTemplate" mixin="MIOG_MainFrameReputationBarMixin, ReputationDetailViewRenownButtonMixin" virtual="true">
+        <Size y="24" />
+
+        <Frames>
+            <StatusBar parentKey="StatusBar" frameStrata="LOW">
+                <BarTexture atlas="UI-HUD-CoolDownManager-Bar"/>
+                <Anchors>
+                    <Anchor point="TOPLEFT" x="2" y="-2"/>
+                    <Anchor point="BOTTOMRIGHT" x="-1" y="4"/>
+                </Anchors>
+            </StatusBar>
+
+            <Frame parentKey="BarArt" setAllPoints="true" frameStrata="LOW">
+                <Layers>
+                    <Layer level="BACKGROUND" textureSubLevel="1">
+                        <Texture parentKey="Background" atlas="UI-HUD-CoolDownManager-Bar-BG">
+                            <Anchors>
+                                <Anchor point="TOPLEFT" y="1"/>
+                                <Anchor point="BOTTOMRIGHT" x="3" y="-3"/>
+                            </Anchors>
+                        </Texture>
+                    </Layer>
+                </Layers>
+            </Frame>
+        </Frames>
+
+        <Layers>
+            <Layer level="OVERLAY">
+                <FontString parentKey="Standing" font="GameFontHighlight">
+                    <Anchors>
+                        <Anchor point="RIGHT" x="-8" y="1"/>
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnEnter method="OnEnter" />
+            <OnMouseDown method="OnMouseDown" />
+        </Scripts>
+    </Frame>
+</Ui>

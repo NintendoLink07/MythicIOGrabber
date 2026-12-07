@@ -1,0 +1,111 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_ApplicationViewerApplicantFrameTemplate" mixin="MIOG_ApplicationViewerApplicantFrameMixin" virtual="true">
+        <Size y="24" />
+        <Layers>
+            <Layer level="BACKGROUND"> 
+                <Texture parentKey="Background" setAllPoints="true"/>
+            </Layer>
+
+            <Layer level="OVERLAY">
+                <FontString parentKey="Name" font="GameFontHighlight" justifyH="LEFT" wordwrap="false" nonspacewrap="false">
+					<Size x="128" />
+                    <Anchors>
+                        <Anchor point="LEFT" relativeKey="$parent" relativePoint="LEFT" x="4" />
+                    </Anchors>
+                </FontString>
+            </Layer>
+
+			<Layer level="ARTWORK">
+				<Texture parentKey="Role" useAtlasSize="true">
+					<Size x="20" y="20"/>
+                    <Anchors>
+                        <Anchor point="LEFT" relativeKey="$parent.Name" relativePoint="RIGHT" x="4" />
+                    </Anchors>
+				</Texture>
+
+				<Texture parentKey="Spec" useAtlasSize="true">
+					<Size x="20" y="20"/>
+                    <Anchors>
+                        <Anchor point="LEFT" relativeKey="$parent.Role" relativePoint="RIGHT" x="4" />
+                    </Anchors>
+				</Texture>
+
+                <Texture parentKey="Divider" atlas="UI-LFG-DividerLine">
+                    <Size y="2" />
+                    <Anchors>
+                        <Anchor point="BOTTOMLEFT"/>
+                        <Anchor point="BOTTOMRIGHT"/>
+                    </Anchors>
+                </Texture>
+			</Layer>
+
+            <Layer level="OVERLAY">
+                <FontString parentKey="Rating1" font="GameFontHighlight" justifyH="LEFT" wordwrap="false" nonspacewrap="false">
+					<Size x="64" />
+                    <Anchors>
+                        <Anchor point="LEFT" relativeKey="$parent.Spec" relativePoint="RIGHT" x="4" />
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Frames>
+        	<Button parentKey="DeclineButton" inherits="UIMenuButtonStretchTemplate">
+				<Size x="24" y="22"/>
+				<Anchors>
+					<Anchor point="RIGHT" x="-3" y="0"/>
+				</Anchors>
+
+				<Layers>
+					<Layer level="ARTWORK">
+						<Texture parentKey="Icon" atlas="groupfinder-icon-redx" useAtlasSize="true">
+							<Anchors>
+								<Anchor point="CENTER" x="0" y="0"/>
+							</Anchors>
+						</Texture>
+					</Layer>
+				</Layers>
+
+				<Scripts>
+					<OnClick>
+						PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                        local parent = self:GetParent()
+                        local data = parent:GetData()
+
+                        if(data) then
+                            if(self.isAck) then
+                                C_LFGList.RemoveApplicant(data.applicantID)
+
+                            else
+                                C_LFGList.DeclineApplicant(data.applicantID)
+
+                            end
+                        end
+					</OnClick>
+				</Scripts>
+				<HighlightTexture file="Interface\Buttons\UI-Common-MouseHilight" alphaMode="ADD"/>
+			</Button>
+			<Button parentKey="InviteButton" inherits="UIMenuButtonStretchTemplate" text="INVITE" motionScriptsWhileDisabled="true">
+				<Size x="80" y="22"/>i
+				<Anchors>
+					<Anchor point="RIGHT" relativeKey="$parent.DeclineButton" relativePoint="LEFT" x="-2"/>
+				</Anchors>
+				<Scripts>
+					<OnClick>
+						PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+                        local parent = self:GetParent()
+                        local data = parent:GetData()
+
+			            C_LFGList.InviteApplicant(data.applicantID)
+
+					</OnClick>
+				</Scripts>
+			</Button>
+        </Frames>
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnLeave function="GameTooltip_Hide" />
+        </Scripts>
+    </Frame>
+</Ui>

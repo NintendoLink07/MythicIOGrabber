@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## [3.10.6](https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/3.10.6) - 2026-08-26
 
 ### Fixed
@@ -14,3 +15,11 @@
 
 - There won't be any updates in August and September.
 Starting October version 4.0 will be released, fully secret value secure and with muuuuch better performance.
+=======
+## [4.0.0a](https://github.com/NintendoLink07/MythicIOGrabber/releases/tag/4.0.0a) - 2026-08-22
+
+### Changed
+
+- This is an alpha build for the recoded MythicIOGrabber.
+Lots to do folks!
+>>>>>>> 2f6d2df (Init for v4)

@@ -1,0 +1,129 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Button name="MIOG_FilterPanelBossGridFilterTemplate" inherits="StaticGridLayoutFrame" virtual="true">
+        <Size x="204" y="32" />
+
+        <Frames>
+            <Button parentKey="GroupsFilter" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridRowSize" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="1" type="number"/>
+                    <KeyValue key="gridColumnSize" value="2" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossFilter1" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="3" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossFilter2" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="4" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter3" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="5" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter4" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="6" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter5" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="7" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter6" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="8" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter7" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="9" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter8" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="10" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossFilter9" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="3" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossFilter10" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="4" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter11" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="5" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter12" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="6" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter13" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="7" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter14" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="8" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter15" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="9" type="number"/>
+                </KeyValues>
+            </Button>
+            
+            <Button parentKey="BossFilter16" inherits="MIOG_FilterPanelBossGridBossTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="10" type="number"/>
+                </KeyValues>
+            </Button>
+        </Frames>
+    </Button>
+</Ui>

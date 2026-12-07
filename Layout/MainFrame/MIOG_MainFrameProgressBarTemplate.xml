@@ -1,0 +1,109 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_MainFrameProgressBarTemplate" inherits="MIOG_MainFrameBarListFrameTemplate" mixin="MIOG_MainFrameProgressBarMixin" virtual="true">
+        <Size y="24" />
+
+        <Frames>
+            <StatusBar parentKey="StatusBar" frameStrata="LOW">
+                <BarTexture atlas="activities-bar-fill"/>
+                <Anchors>
+                    <Anchor point="TOPLEFT" x="2" y="-2"/>
+                    <Anchor point="BOTTOMRIGHT" x="-4" y="4"/>
+                </Anchors>
+            </StatusBar>
+            
+            <Frame parentKey="BarArt" setAllPoints="true" frameStrata="LOW">
+                <Layers>
+                    <Layer level="BACKGROUND" textureSubLevel="1">
+                        <Texture parentKey="Background" atlas="UI-HUD-CoolDownManager-Bar-BG">
+                            <Anchors>
+                                <Anchor point="TOPLEFT" y="1"/>
+                                <Anchor point="BOTTOMRIGHT" x="3" y="-3"/>
+                            </Anchors>
+                        </Texture>
+                    </Layer>
+                </Layers>
+            </Frame>
+        </Frames>
+
+        <Layers>
+            <Layer level="OVERLAY">
+                <Texture parentKey="Checkmark" atlas="activities-icon-checkmark" hidden="true">
+                    <Size x="14" y="14" />
+                    <Anchors>
+                        <Anchor point="LEFT" relativeKey="$parent.Name" relativePoint="TOPRIGHT" x="-2" y="2"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+        </Layers>
+
+        <Frames>
+            <Frame parentKey="ExtraBarArt" setAllPoints="true" frameStrata="LOW">
+                <Layers>
+                    <Layer level="BORDER">
+						<Texture parentKey="BarBackgroundGlow" atlas="activities-bar-background-glow" hidden="true">
+                            <Anchors>
+                                <Anchor point="TOPLEFT" relativeKey="$parent.$parent.BarArt.Background" x="-4" y="3"/>
+                                <Anchor point="BOTTOMRIGHT" relativeKey="$parent.$parent.BarArt.Background" x="-2"/>
+                            </Anchors>
+						</Texture>
+                    </Layer>
+                </Layers>
+            </Frame>
+
+            <Frame parentKey="Checkpoint8" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" x="-6"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint7" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint8" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint6" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint7" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint5" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint6" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint4" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint5" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint3" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint4" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint2" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint3" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="Checkpoint1" inherits="MIOG_MainFrameProgressBarCheckpointTemplate">
+                <Anchors>
+                    <Anchor point="RIGHT" relativeKey="$parent.Checkpoint2" relativePoint="LEFT" x="-4"/>
+                </Anchors>
+            </Frame>
+        </Frames>
+        
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnEnter method="OnEnter" />
+            <OnMouseDown method="OnMouseDown" />
+        </Scripts>
+    </Frame>
+</Ui>

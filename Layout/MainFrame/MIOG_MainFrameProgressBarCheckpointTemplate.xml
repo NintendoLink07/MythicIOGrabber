@@ -1,0 +1,31 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_MainFrameProgressBarCheckpointTemplate" virtual="true">
+        <Size x="14" y="14" />
+
+        <Layers>
+            <Layer level="ARTWORK">
+                <Texture parentKey="Diamond" atlas="activities-complete-diamond" setAllPoints="true" hidden="true" />
+
+                <Texture parentKey="Ring" atlas="activities-reward-border" setAllPoints="true" hidden="true" />
+                
+                <Texture parentKey="Glow" alphaMode="ADD" atlas="activities-complete-diamond-glow" setAllPoints="true" hidden="true" />
+            </Layer>
+            
+            <Layer level="OVERLAY">
+                <Texture parentKey="Checkmark" atlas="activities-icon-checkmark" hidden="true">
+                    <Size x="10" y="10" />
+                    <Anchors>
+                        <Anchor point="CENTER" y="1"/>
+                    </Anchors>
+                </Texture>
+
+                <FontString parentKey="Text" inherits="GameFontHighlight" outline="THICK" hidden="true">
+                    <Anchors>
+                        <Anchor point="CENTER" relativeKey="$parent" relativePoint="TOP" y="5"/>
+                    </Anchors>
+                </FontString>  
+            </Layer>
+        </Layers>
+    </Frame>
+</Ui>

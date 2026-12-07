@@ -1,0 +1,1 @@
+"Miog.MainFrame.RefreshBars"

@@ -1,0 +1,101 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_FilterPanelGroupsGridTemplate" mixin="MIOG_FilterPanelGroupsGridMixin" inherits="StaticGridLayoutFrame" virtual="true">
+        <Size x="204" y="112" />
+        
+		<KeyValues>
+			<KeyValue key="childXPadding" value="1" type="number"/>
+			<KeyValue key="childYPadding" value="1" type="number"/>
+		</KeyValues>
+
+        <Frames>
+            <Button parentKey="ActivityFilter1" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="1" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter2" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="2" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter3" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="3" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter4" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="1" type="number"/>
+                    <KeyValue key="gridColumn" value="4" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter5" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="1" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter6" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="2" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter7" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="3" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter8" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="2" type="number"/>
+                    <KeyValue key="gridColumn" value="4" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter9" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="3" type="number"/>
+                    <KeyValue key="gridColumn" value="1" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter10" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="3" type="number"/>
+                    <KeyValue key="gridColumn" value="2" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter11" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="3" type="number"/>
+                    <KeyValue key="gridColumn" value="3" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="ActivityFilter12" inherits="MIOG_FilterPanelGroupsGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="gridRow" value="3" type="number"/>
+                    <KeyValue key="gridColumn" value="4" type="number"/>
+                </KeyValues>
+            </Button>
+        </Frames>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+        </Scripts>
+    </Frame>
+</Ui>

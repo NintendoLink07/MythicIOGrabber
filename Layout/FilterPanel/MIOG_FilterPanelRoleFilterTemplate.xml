@@ -1,0 +1,19 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_FilterPanelRoleFilterTemplate" inherits="MIOG_FilterPanelSpinnerFilterTemplate" mixin="MIOG_FilterPanelRoleFilterMixin" virtual="true">
+        <Size y="34"/>
+
+        <Frames>
+            <CheckButton parentKey="ConnectorBox" inherits="MIOG_ConnectorFrameTemplate">
+                <Size x="16" y="16" />
+                <Anchors>
+                    <Anchor point="LEFT" relativeKey="$parent.CheckboxFilter.Text" relativePoint="RIGHT" x="6" />
+                </Anchors>
+            </CheckButton>
+        </Frames>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+        </Scripts>
+    </Frame>
+</Ui>

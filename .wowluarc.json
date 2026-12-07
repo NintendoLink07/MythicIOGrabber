@@ -1,0 +1,8 @@
+{"globals": { "read": ["RaiderIO"] }, 
+  "editor": {
+    "autoInsertEnd": false
+  },
+  "diagnostics": {
+    "enable": ["need-check-nil"]
+  }
+}

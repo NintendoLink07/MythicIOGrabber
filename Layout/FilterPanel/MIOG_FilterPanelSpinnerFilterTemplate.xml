@@ -1,0 +1,31 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_FilterPanelSpinnerFilterTemplate" mixin="MIOG_FilterPanelDualSpinnerFilterMixin" virtual="true">
+        <Size y="34"/>
+
+        <Frames>
+            <Frame parentKey="CheckboxFilter" inherits="MIOG_FilterPanelCheckboxFilterTemplate">
+                <Size x="16" y="16" />
+                <Anchors>
+                    <Anchor point="TOPLEFT"/>
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="MinimumSpinner" inherits="MIOG_FilterPanelNumericSpinnerTemplate">
+                <Anchors>
+                    <Anchor point="TOPLEFT" relativeKey="$parent.CheckboxFilter.CheckButton" relativePoint="BOTTOMLEFT" x="20" />
+                </Anchors>
+            </Frame>
+
+            <Frame parentKey="MaximumSpinner" inherits="MIOG_FilterPanelNumericSpinnerTemplate">
+                <Anchors>
+                    <Anchor point="LEFT" relativeKey="$parent.MinimumSpinner" relativePoint="RIGHT" x="12" />
+                </Anchors>
+            </Frame>
+        </Frames>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+        </Scripts>
+    </Frame>
+</Ui>

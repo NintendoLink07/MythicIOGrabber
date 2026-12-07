@@ -1,0 +1,29 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Button name="MIOG_SearchPanelSearchResultRatingFrameTemplate" virtual="true">
+        <Size y="48" />
+
+        <Layers>
+            <Layer level="OVERLAY">
+                <FontString parentKey="Rating2" font="GameFontHighlightMedium" justifyH="RIGHT" justifyV="MIDDLE" outline="NORMAL" text="Test2">
+                    <Size x="62" />
+                
+                    <Anchors>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.Divider" relativePoint="TOPRIGHT" x="-34" y="4"/>
+                    </Anchors>
+                </FontString>
+
+                <FontString parentKey="Rating1" font="GameFontHighlightMedium" justifyH="RIGHT" justifyV="MIDDLE" outline="NORMAL" text="Test3">
+                    <Size x="62" />
+                    <Anchors>
+                        <Anchor point="RIGHT" relativeKey="$parent.Rating2" relativePoint="LEFT" x="-2" />
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+        </Scripts>
+    </Button>
+</Ui>

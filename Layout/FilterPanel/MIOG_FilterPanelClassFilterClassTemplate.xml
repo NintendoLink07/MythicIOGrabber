@@ -1,0 +1,30 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_FilterPanelClassFilterClassTemplate" virtual="true">
+        <Size x="38" y="16"/>
+
+        <Frames>
+            <CheckButton parentKey="CheckButton" inherits="MinimalCheckboxTemplate" checked="true">
+                <Size x="16" y="16" />
+                <Anchors>
+                    <Anchor point="LEFT" relativeKey="$parent" relativePoint="LEFT" x="2"/>
+                </Anchors>
+            </CheckButton>
+        </Frames>
+        
+        <Layers>
+            <Layer level="ARTWORK">
+                <Texture parentKey="Icon">
+                    <Size x="14" y="14" />
+                    <Anchors>
+                        <Anchor point="LEFT" relativeKey="$parent.CheckButton" relativePoint="RIGHT" x="2" />
+                    </Anchors>
+
+                    <Scripts>
+                        <OnLeave function="GameTooltip_Hide" />
+                    </Scripts>
+                </Texture>
+            </Layer>
+        </Layers>
+    </Frame>
+</Ui>

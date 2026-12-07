@@ -1,0 +1,141 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Button name="MIOG_MainFrameQueuePanelFrameTemplate" mixin="MIOG_MainFrameQueuePanelFrameMixin" virtual="true">
+        <Size y="40" />
+
+        <HighlightTexture parentKey="Highlight" atlas="ClickCastList-ButtonHighlight" setAllPoints="true" alphaMode="ADD"/>
+
+        <Frames>
+            <Button parentKey="CancelButton" inherits="UIPanelCloseButton" mixin="MIOG_MainFrameQueuePanelFrameCancelButtonMixin" framestrata="DIALOG" toplevel="true">
+                <Size x="14" y="14" />
+                <Anchors>
+                    <Anchor point="TOPRIGHT" x="-2" y="-3"/>
+                </Anchors>
+
+                <Scripts>
+                    <OnClick method="OnClick" />
+                </Scripts>
+            </Button>
+            
+            <Frame parentKey="StatusFrame" setAllPoints="true" framestrata="DIALOG" hidden="true">
+                <Layers>
+                    <Layer level="BACKGROUND">
+                        <Texture setAllPoints="true">
+                            <Color r="0.1" g="0.1" b="0.1" a="0.9" />
+                        </Texture>
+                    </Layer>
+                    <Layer level="OVERLAY">
+                        <FontString parentKey="Text" font="GameFontHighlight" justifyH="CENTER" justifyV="MIDDLE" outline="NORMAL">
+                            <Anchors>
+                                <Anchor point="CENTER"/>
+                            </Anchors>
+                        </FontString>
+                    </Layer>
+                </Layers>
+            </Frame>
+        </Frames>
+
+        <Layers>
+            <Layer level="BORDER" textureSubLevel="-1">
+                <Texture parentKey="BackgroundBorder" setAllPoints="true" atlas="ClickCastList-ButtonBackground" />
+            </Layer>
+
+            <Layer level="BACKGROUND">
+                <Texture parentKey="Background" vertTile="true" horizTile="true" />
+            </Layer> 
+            
+            <Layer level="OVERLAY" textureSubLevel="-1">
+                <Texture parentKey="BackgroundOverlay" hidden="true">
+                    <Color r="0.1" g="0.1" b="0.1" a="0.35" />
+
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.Background"/>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.Background"/>
+                    </Anchors>
+                </Texture>
+
+                <Texture parentKey="Icon">
+                    <Size x="32" y="32" />
+                    <Anchors>
+                        <Anchor point="LEFT" x="4"/>
+                    </Anchors>
+                </Texture>
+
+                <MaskTexture parentKey="CircleMask" file="Interface\Common\common-iconmask" hWrapMode="CLAMPTOBLACKADDITIVE" vWrapMode="CLAMPTOBLACKADDITIVE">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.Icon" relativePoint="TOPLEFT"/>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.Icon" relativePoint="BOTTOMRIGHT"/>
+                    </Anchors>
+                    <MaskedTextures>
+                        <MaskedTexture childKey="Icon"/>
+                    </MaskedTextures>
+                </MaskTexture>
+                
+                <FontString parentKey="TopText" font="GameFontHighlight" justifyH="LEFT" wordwrap="false" nonspacewrap="false">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.Icon" relativePoint="TOPRIGHT" x="4"/>
+                        <Anchor point="RIGHT" relativeKey="$parent.CancelButton" relativePoint="BOTTOMLEFT" x="-4"/>
+                    </Anchors>
+                </FontString>
+
+                <Texture parentKey="Divider" file="Interface\\Common\\UI-TooltipDivider-Transparent">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.TopText" relativePoint="BOTTOMLEFT"/>
+                        <Anchor point="TOPRIGHT" relativeKey="$parent.TopText" relativePoint="BOTTOMRIGHT"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+        </Layers>
+
+        <Frames>
+            <StatusBar parentKey="ProgressBar" mixin="SmoothStatusBarMixin">
+                <BarTexture atlas="activities-bar-fill"/>
+                <Size y="2" />
+                <Anchors>
+                    <Anchor point="BOTTOMLEFT" relativeKey="$parent.Icon" relativePoint="BOTTOMRIGHT" x="4"/>
+                    <Anchor point="RIGHT" x="-4"/>
+                </Anchors>
+            </StatusBar>
+        </Frames>
+
+        <Layers>
+            <Layer level="OVERLAY" textureSubLevel="-1">
+                <FontString parentKey="ProgressBarText" font="GameFontHighlightExtraSmallLeft" justifyH="RIGHT" wordwrap="false" nonspacewrap="false">
+                    <Anchors>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ProgressBar" relativePoint="TOPRIGHT" y="3"/>
+                    </Anchors>
+                </FontString>
+
+                <FontString parentKey="BottomText" font="GameFontHighlightSmallLeft" wordwrap="false" nonspacewrap="false">
+                    <Anchors>
+                        <Anchor point="BOTTOMLEFT" relativeKey="$parent.ProgressBar" relativePoint="TOPLEFT" y="3"/>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ProgressBarText" relativePoint="TOPLEFT" x="-3"/>
+                    </Anchors>
+                </FontString>
+            </Layer>
+
+            <Layer level="ARTWORK" textureSubLevel="-1">
+                <Texture parentKey="BarBackground" atlas="activities-bar-background">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.ProgressBar" x="1"/>
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ProgressBar" x="-2" y="-1"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+
+            <Layer level="ARTWORK">
+                <Texture parentKey="BarBorder" atlas="activities-bar-border">
+                    <Anchors>
+                        <Anchor point="TOPLEFT" relativeKey="$parent.ProgressBar" x="-1" />
+                        <Anchor point="BOTTOMRIGHT" relativeKey="$parent.ProgressBar" x="1" y="-1"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+        </Layers>
+        
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnLeave function="GameTooltip_Hide" />
+        </Scripts>
+    </Button>
+</Ui>

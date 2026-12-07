@@ -1,0 +1,35 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Button name="MIOG_FilterPanelGroupsGridFilterTemplate" inherits="BackdropTemplate" mixin="MIOG_FilterPanelGroupsGridFilterMixin" virtual="true">
+        <Size x="48" y="32" />
+        <Layers>
+            <Layer level="BACKGROUND" textureSubLevel="-1"> 
+                <Texture parentKey="Background" setAllPoints="true" />
+            </Layer>
+
+            <Layer level="BACKGROUND"> 
+                <Texture parentKey="TextBackground">
+                    <Size y="13" />
+                    <Color r="0.05" g="0.05" b="0.05" a="0.7" />
+                    <Anchors>
+                        <Anchor point="BOTTOMLEFT" y="1"/>
+                        <Anchor point="BOTTOMRIGHT" y="1"/>
+                    </Anchors>
+                </Texture>
+            </Layer>
+
+            <Layer level="OVERLAY">
+                <FontString parentKey="Text" font="GameFontHighlight" wordwrap="false" nonspacewrap="false" text="TEST">
+                    <Anchors>
+                        <Anchor point="BOTTOM" y="2" />
+                    </Anchors>
+                </FontString>
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnClick method="ToggleStatus" />
+        </Scripts>
+    </Button>
+</Ui>

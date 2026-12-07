@@ -1,0 +1,21 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <CheckButton name="MIOG_ConnectorFrameTemplate" mixin="MIOG_ConnectorFrameMixin" virtual="true">
+        <NormalTexture atlas="Soulbinds_Collection_Charge_Inactive" />
+        <CheckedTexture atlas="Soulbinds_Collection_Charge_Active" />
+
+        <Layers>
+            <Layer level="BORDER">
+                <Texture parentKey="Border" setAllPoints="true" atlas="Soulbinds_Portrait_Border" />
+            </Layer>
+        </Layers>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+            <OnShow method="OnShow" />
+            <OnClick method="OnClick" />
+            <OnEnter method="OnEnter" />
+            <OnLeave function="GameTooltip_Hide" />
+        </Scripts>
+    </CheckButton>
+</Ui>

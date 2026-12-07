@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Interface: 120100
 ## Title: Mythic IO Grabber
 ## Author: Rhany-Ravencrest
@@ -8,11 +9,23 @@
 ## SavedVariables: MIOG_NewSettings
 ## SavedVariablesPerCharacter: MIOG_CharacterSettings
 ## AddonCompartmentFunc: MIOG_OpenInterfaceOptions
+=======
+## Interface: 120105
+## Title: Mythic IO Grabber
+## Author: Rhany-Ravencrest
+## OptionalDeps: RaiderIO
+## IconTexture: Interface\AddOns\MythicIOGrabber\res\infoIcons\logo_noText_128.png
+## Notes: Replacement addon for Blizzard Dungeons & Raids frame
+## Version: 4.0.0b
+## SavedVariables: MIOG_GlobalConfig
+## SavedVariablesPerCharacter: MIOG_CharacterConfig
+>>>>>>> 2f6d2df (Init for v4)
 
 ## X-Curse-Project-ID: 916354
 ## X-Wago-ID: EGPXd3G1
 ## X-Website: https://github.com/NintendoLink07/MythicIOGrabber
 
+<<<<<<< HEAD
 MythicIOGrabber.lua
 PVEFrame2.lua
 
@@ -415,3 +428,99 @@ XML\GearingTable\MIOG_GearingTableSmartHeaderTemplate.xml
 XML\GearingTable\GearingTableSmartCellMixin.lua
 XML\GearingTable\MIOG_GearingTableSmartCellTemplate.xml
 XML\GearingTable\MIOG_GearingTableLineTemplate.xml
+=======
+Settings\MIOG_ConfigPanelMixin.lua
+Settings\GlobalConfig.lua
+Settings\MIOG_GreatVaultData.lua
+
+Utils\RaiderIOUtils.lua
+Utils\ColorUtils.lua
+Utils\DatabaseUtils.lua
+Utils\SecureUtils.lua
+Utils\BackdropUtils.lua
+
+Mixins\MIOG_ConnectorFrameMixin.lua
+Mixins\MIOG_TabulatorMixin.lua
+Mixins\MIOG_SortBarMixin.lua
+Mixins\MIOG_CustomEditModeMixin.lua
+
+Mixins\FilterPanel\MIOG_FilterPanelMixin.lua
+
+Mixins\ApplicationViewer\MIOG_ApplicationViewerMixin.lua
+
+Mixins\EntryCreation\MIOG_EntryCreationMixin.lua
+
+Mixins\SearchPanel\MIOG_SearchPanelMixin.lua
+
+Mixins\MainFrame\MIOG_MainFrameQueuePanelMixin.lua
+Mixins\MainFrame\MIOG_DualStateButtonMixin.lua
+Mixins\MainFrame\MIOG_MainFrameMixin.lua
+
+Layout\MIOG_ExpandButtonTemplate.xml
+Layout\MIOG_ConnectorFrameTemplate.xml
+Layout\MIOG_SpacerFrameTemplate.xml
+
+Layout\SettingsPanel\MIOG_SettingsPanel.xml
+
+Layout\SortBar\MIOG_SortBarButtonTemplate.xml
+Layout\SortBar\MIOG_SortBarTemplate.xml
+
+Layout\FilterPanel\MIOG_FilterPanelBossGridBossTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelBossGridFilterTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelBossGridTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelGroupsGridFilterTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelGroupsGridTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelRoleFilterTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelNumericSpinnerTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelCheckboxFilterTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelSpinnerFilterTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelClassFilterClassTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanelClassFilterTemplate.xml
+Layout\FilterPanel\MIOG_FilterPanel.xml
+
+Layout\ApplicationViewer\MIOG_ApplicationViewerMultiApplicantFrameTemplate.xml
+Layout\ApplicationViewer\MIOG_ApplicationViewerApplicantFrameTemplate.xml
+Layout\ApplicationViewer\MIOG_ApplicationViewer.xml
+
+Layout\EntryCreation\MIOG_EntryCreation.xml
+
+Layout\SearchPanel\MIOG_SearchPanelSearchResultLargeGroupFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultSmallGroupFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultClassListFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultDelvesFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultDungeonsFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResult10ManFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResult5ManFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResult3ManFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResult2ManFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultMemberFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultClassFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultRatingFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultRaidBossTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultRaidsFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanelSearchResultFrameTemplate.xml
+Layout\SearchPanel\MIOG_SearchPanel.xml
+
+Layout\MainFrame\MIOG_MainFrameNavBarButtonTemplate.xml
+Layout\MainFrame\MIOG_MainFrameTabButtonTemplate.xml
+Layout\MainFrame\MIOG_MainFrameLastGroupPanel.xml
+Layout\MainFrame\MIOG_MainFrameCurrencyBarFrameTemplate.xml
+Layout\MainFrame\MIOG_DualStateButtonTemplate.xml
+Layout\MainFrame\MIOG_MainFrameCurrencyBar.xml
+Layout\MainFrame\MIOG_MainFrameBarListFrameTemplate.xml
+Layout\MainFrame\MIOG_MainFrameProgressBarCheckpointTemplate.xml
+Layout\MainFrame\MIOG_MainFrameProgressBarTemplate.xml
+Layout\MainFrame\MIOG_MainFrameReputationBarTemplate.xml
+
+Layout\MainFrame\QueuePanel\MiniPanel\MIOG_MainFrameQueuePanelMiniPanel.xml
+Layout\MainFrame\QueuePanel\MIOG_MainFrameQueuePanelListingFrameTemplate.xml
+Layout\MainFrame\QueuePanel\MIOG_MainFrameQueuePanelLFGQueueFrameTemplate.xml
+Layout\MainFrame\QueuePanel\MIOG_MainFrameQueuePanelApplicationFrameTemplate.xml
+Layout\MainFrame\QueuePanel\MIOG_MainFrameQueuePanelFrameTemplate.xml
+
+Layout\MainFrame\MIOG_MainFrame.xml
+
+GlobalFunctions.lua
+Constants.lua
+MythicIOGrabber.lua
+>>>>>>> 2f6d2df (Init for v4)

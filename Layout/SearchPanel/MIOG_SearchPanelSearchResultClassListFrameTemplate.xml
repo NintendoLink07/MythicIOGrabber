@@ -1,0 +1,99 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Button name="MIOG_SearchPanelSearchResultClassListFrameTemplate" inherits="MIOG_SearchPanelSearchResultFrameTemplate" mixin="MIOG_SearchPanelSearchResultClassListFrameMixin" virtual="true">
+        <Frames>
+            <Frame parentKey="ClassPanel">
+                <!-- numClasses * width + (numClasses - 1) * spacing -->
+                <Size x="284" y="20" />
+                
+                <Anchors>
+                    <Anchor point="BOTTOMRIGHT" x="-28" y="1"/>
+                </Anchors>
+
+                <Frames>
+                    <Frame parentKey="EVOKER" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT"/>
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="DEMONHUNTER" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.EVOKER" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="DRUID" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.DEMONHUNTER" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="MONK" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.DRUID" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="WARLOCK" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.MONK" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="MAGE" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.WARLOCK" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="SHAMAN" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.MAGE" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="DEATHKNIGHT" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.SHAMAN" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="PRIEST" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.DEATHKNIGHT" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="ROGUE" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.PRIEST" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="HUNTER" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.ROGUE" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="PALADIN" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.HUNTER" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+
+                    <Frame parentKey="WARRIOR" parentArray="classes" inherits="MIOG_SearchPanelSearchResultClassFrameTemplate">
+                        <Anchors>
+                            <Anchor point="RIGHT" relativeKey="$parent.PALADIN" relativePoint="LEFT" x="-2" />
+                        </Anchors>
+                    </Frame>
+                </Frames>
+            </Frame>
+        </Frames>
+
+        <Scripts>
+            <OnLoad method="OnLoad" />
+        </Scripts>
+    </Button>
+</Ui>

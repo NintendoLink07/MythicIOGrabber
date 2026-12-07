@@ -1,0 +1,85 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+    <Frame name="MIOG_FilterPanelBossGridTemplate" inherits="VerticalLayoutFrame" virtual="true">
+        <Size x="204" y="160" />
+        
+		<KeyValues>
+			<KeyValue key="childXPadding" value="1" type="number"/>
+			<KeyValue key="childYPadding" value="1" type="number"/>
+		</KeyValues>
+
+        <Frames>
+            <Button parentKey="BossGroupFilter1" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="1" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter2" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="2" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter3" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="3" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter4" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="4" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter5" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="5" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter6" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="6" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter7" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="7" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter8" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="8" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter9" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="9" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter10" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="10" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter11" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="11" type="number"/>
+                </KeyValues>
+            </Button>
+
+            <Button parentKey="BossGroupFilter12" inherits="MIOG_FilterPanelBossGridFilterTemplate">
+                <KeyValues>
+                    <KeyValue key="layoutIndex" value="12" type="number"/>
+                </KeyValues>
+            </Button>
+        </Frames>
+    </Frame>
+</Ui>
